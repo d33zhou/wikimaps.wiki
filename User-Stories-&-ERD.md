@@ -35,3 +35,5 @@ As a `user`, I want `log into the site`, to `authenticate myself`.
 ## ERD!
 [ERD Diagram- Wiki maps]
 https://drive.google.com/file/d/1ffqo0qbrlyIeATg0p0g2bDUt5qeezCEf/view?usp=sharing
+
+![ERD](https://lh3.googleusercontent.com/ggXWmW6jyS_l_5imChjp4tUArez8DAZLP_LFzQQ4-cUkSsdBTluyOeJVvgIrAoFEoLEDrkows13p616SKwLP=w1440-h1578-rw)
