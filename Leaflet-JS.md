@@ -8,3 +8,4 @@
 ## Other Resources
 * [mapTiler](https://cloud.maptiler.com/maps/streets/)
 * [Google Street Tiles](https://gis.stackexchange.com/questions/225098/using-google-maps-static-tiles-with-leaflet)
+* [Map Markers](https://mapicons.mapsmarker.com/) - could be stretch based on genre of map
