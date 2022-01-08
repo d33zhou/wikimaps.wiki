@@ -1,0 +1,1 @@
+[Adding images to a database](https://www.postgresql.org/docs/7.4/jdbc-binary-data.html)
