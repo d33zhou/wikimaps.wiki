@@ -3,6 +3,7 @@
 
 ## YouTube Tutorials:
 * [Leaflet crash course | All you need to know about leaflet](https://youtu.be/ls_Eue1xUtY)
+* [Leaflet Tutorial Playlist](https://www.youtube.com/playlist?list=PLGHe6Moaz52PUNP4DtIshALDogSURIlYB)
 
 ## Other Resources
 * [mapTiler](https://cloud.maptiler.com/maps/streets/)
