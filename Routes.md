@@ -4,9 +4,10 @@
 ***
 
 # Maps
-* `GET /maps` --list of maps
+* `GET /maps` --list of maps page
+* `GET /maps/create` --create a new map page
 * `GET /maps/:id` --specific map with points (add points from this page)
-* `POST /maps/:id` --create a new map
+* `POST /maps/:id` --create a new map, update to database
 
 ***
 
