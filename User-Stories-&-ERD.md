@@ -32,4 +32,6 @@ As a `reg-user`, I want to `have a profile, indicating my favourite maps and map
 
 As a `user`, I want `log into the site`, to `authenticate myself`.
 
-## ERD![ERD Diagram- Wiki maps](https://drive.google.com/file/d/1ffqo0qbrlyIeATg0p0g2bDUt5qeezCEf/view?usp=sharing)
+## ERD!
+[ERD Diagram- Wiki maps]
+https://drive.google.com/file/d/1ffqo0qbrlyIeATg0p0g2bDUt5qeezCEf/view?usp=sharing
