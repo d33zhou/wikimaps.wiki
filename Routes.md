@@ -1,13 +1,19 @@
-* GET / --home page/info
-* GET /maps --list of maps
-* GET /favourites --list of user's favourite maps
-* GET /contributions --list of user's contributions
+# Main
+* `GET /` --home page/info
 
-* GET /maps/:id --specific map with points (add points from this page)
-* POST /maps/:id --create a new map
+***
 
-* GET /login --user login
+# Maps
+* `GET /maps` --list of maps
+* `GET /maps/:id` --specific map with points (add points from this page)
+* `POST /maps/:id` --create a new map
 
-* GET /logout --user logout
-* GET /register --user registration page
-* POST /register --new user registration
+***
+
+# Users
+* `GET /users/favourites` --list of user's favourite maps
+* `GET /users/contributions` --list of user's contributions
+* `GET /users/login` --user login
+* `GET /users/logout` --user logout
+* `GET /users/register` --user registration page
+* `POST /users/register` --new user registration
