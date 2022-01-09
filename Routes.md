@@ -17,4 +17,5 @@
 * `GET /users/login` --user login
 * `GET /users/logout` --user logout
 * `GET /users/register` --user registration page
+* `POST /users/login` --user login authentication
 * `POST /users/register` --new user registration
